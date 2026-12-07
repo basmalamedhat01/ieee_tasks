@@ -1,0 +1,42 @@
+body {
+    background-color: white;
+}
+
+.container {
+    display: flex;
+}
+
+.card {
+    padding: 20px;
+    color: white;
+    width: 30%;
+}
+
+.one {
+    background-color: orange;
+}
+
+.two {
+    background-color: teal;
+}
+
+.three {
+    background-color: green;
+}
+
+button {
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+button:hover {
+    background-color: gray;
+}
+
+@media (max-width: 600px) {
+    .container {
+        flex-direction: column;
+    }
+}
